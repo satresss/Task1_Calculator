@@ -1,1 +1,3 @@
-﻿Console.WriteLine("Hello, World!");
+﻿using Task1_Calculator;
+
+ConsoleService.Entry();
