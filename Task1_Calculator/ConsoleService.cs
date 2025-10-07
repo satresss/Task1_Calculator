@@ -16,23 +16,15 @@ namespace Task1_Calculator
                 char mathOperator = ReadOperator("Введите математическую операцию (+, -, *, /) > ");
                 double secondOperand = ReadDouble("Введите второе число > ");
 
-                try
+                double result = mathOperator switch
                 {
-                    double result = mathOperator switch
-                    {
-                        '+' => Calculator.Add(firstOperand, firstOperand),
-                        '-' => Calculator.Substract(firstOperand, firstOperand),
-                        '*' => Calculator.Multiply(firstOperand, firstOperand),
-                        '/' => Calculator.Divide(firstOperand, firstOperand),
-                        _ => throw new InvalidOperationException("Неверный оператор")
-                    };
-
-                    Console.WriteLine($"Ответ > {result}");
-                }
-                catch (Exception ex)
-                {
-                    Console.WriteLine($"Ошибка: {ex.Message}");
-                }
+                    '+' => Calculator.Add(firstOperand, firstOperand),
+                    '-' => Calculator.Substract(firstOperand, firstOperand),
+                    '*' => Calculator.Multiply(firstOperand, firstOperand),
+                    '/' => Calculator.Divide(firstOperand, firstOperand),
+                    _ => throw new InvalidOperationException("Неверный оператор")
+                };
+                Console.WriteLine($"Ответ > {result}");
 
                 if (!Exit()) break;
             }

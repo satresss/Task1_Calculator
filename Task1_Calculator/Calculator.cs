@@ -13,7 +13,7 @@ namespace Task1_Calculator
         public static double Multiply(double firstOperand, double secondOperand)=> firstOperand * secondOperand;
         public static double Divide(double firstOperand, double secondOperand)
         {
-            if (secondOperand == 0) { 
+            if (secondOperand == 0.0) { 
                 throw new DivideByZeroException("Деление на ноль невозможно");
             }
             return firstOperand / secondOperand;
